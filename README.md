@@ -46,6 +46,14 @@ The project mimics how an Android app would communicate with a **LoRa gateway** 
 The goal is to provide **learning and prototyping experience** for Android LoRa communication flows before integrating with actual hardware.
 
 ---
+## 📊 Tech Stack
+```mermaid
+pie title Tech Stack Breakdown
+   "XML (Layouts)" : 25
+    "Java" : 60
+    "Gradle" : 10
+    "Other (Configs)" : 5
+```
 
 ## 📦 Installation
 
@@ -63,3 +71,16 @@ git clone https://github.com/your-username/android-lora-app.git
 
 # 4. Run the App
 # Choose an emulator or physical device and click ▶️ Run
+```
+## 👤 Contact
+
+- **Name:** Gokulakrishnan S  
+- **Email:** [sivalingamgokulakrishnan@gmail.com](mailto:sivalingamgokulakrishnan@gmail.com)  
+- **Website:** 🌐 [www.gokulakrishnan.online](http://www.gokulakrishnan.online)
+
+
+---
+
+
+
+
