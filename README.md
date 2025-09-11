@@ -61,7 +61,8 @@ Follow these steps to set up and run the project:
 
 ```bash
 # 1. Clone the Repository
-git clone https://github.com/your-username/android-lora-app.git
+git clone https://github.com/GokulakrishnaSivalingam/LoRa-Based-Communication-System
+.git
 
 # 2. Open the project in Android Studio
 # File > Open > Select the cloned folder
